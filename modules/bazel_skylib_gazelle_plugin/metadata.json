@@ -1,0 +1,16 @@
+{
+    "homepage": "https://github.com/bazelbuild/bazel-skylib",
+    "maintainers": [
+        {
+            "email": "bazel-dev@googlegroups.com",
+            "name": "The Bazel Team"
+        }
+    ],
+    "repository": [
+        "github:bazelbuild/bazel-skylib"
+    ],
+    "versions": [
+        "1.4.0"
+    ],
+    "yanked_versions": {}
+}
